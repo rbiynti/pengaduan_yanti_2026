@@ -1,0 +1,357 @@
+/* ========================= */
+/* RESET */
+/* ========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ========================= */
+/* BODY */
+/* ========================= */
+body {
+    background: linear-gradient(135deg, #ffd6e8, #fff0f6);
+    min-height: 100vh;
+    padding: 30px;
+    color: #4a4a4a;
+}
+
+/* ========================= */
+/* CONTAINER */
+/* ========================= */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(255, 105, 180, 0.15);
+}
+
+/* ========================= */
+/* HEADER */
+/* ========================= */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.header h2 {
+    color: #e91e63;
+}
+
+.user-info {
+    background: #ffe4ec;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #c2185b;
+}
+
+/* ========================= */
+/* BUTTON */
+/* ========================= */
+.btn, button {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: linear-gradient(to right, #ff6f91, #ff9a9e);
+}
+
+.btn-danger {
+    background: linear-gradient(to right, #ff4d6d, #ff758f);
+}
+
+.btn-secondary {
+    background: linear-gradient(to right, #ff85a2, #ffb3c6);
+}
+
+.btn:hover, button:hover {
+    opacity: 0.85;
+}
+
+/* ========================= */
+/* FORM */
+/* ========================= */
+form label {
+    display: block;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #c2185b;
+}
+
+form input,
+form textarea,
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 10px;
+    border: 1px solid #ffc1d6;
+    outline: none;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    border-color: #ff4d6d;
+    box-shadow: 0 0 6px rgba(255, 77, 109, 0.2);
+}
+
+/* ========================= */
+/* TABLE */
+/* ========================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th {
+    background: linear-gradient(to right, #ff6f91, #ff9a9e);
+    color: white;
+    padding: 10px;
+}
+
+table td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ffd1e8;
+}
+
+table tr:nth-child(even) {
+    background: #fff0f6;
+}
+
+/* ========================= */
+/* STATUS */
+/* ========================= */
+.status {
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    color: white;
+}
+
+.status.pending {
+    background: #ffb3c6;
+}
+
+.status.proses {
+    background: #ff6f91;
+}
+
+.status.selesai {
+    background: #ff4d6d;
+}
+
+/* ========================= */
+/* CARD */
+/* ========================= */
+.card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 20px rgba(255, 105, 180, 0.15);
+}
+
+/* ========================= */
+/* FEEDBACK */
+/* ========================= */
+.feedback-box {
+    background: #fff0f6;
+    border-left: 4px solid #ff6f91;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    color: #5a2a3a;
+}
+
+/* ========================= */
+/* LOGIN */
+/* ========================= */
+.login-container {
+    max-width: 400px;
+    margin: 80px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(255, 105, 180, 0.2);
+}
+
+.login-container input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid #ffc1d6;
+}
+
+.btn-login {
+    width: 100%;
+    background: linear-gradient(135deg, #ff6f91, #ff9a9e);
+    color: white;
+}
+
+/* ========================= */
+/* DASHBOARD MENU */
+/* ========================= */
+.menu a {
+    display: block;
+    text-decoration: none;
+    background: #ffe4ec;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    color: #c2185b;
+    text-align: center;
+    transition: 0.3s;
+    border: 1px solid #ffd1e8;
+}
+
+.menu a:hover {
+    background: #ffccd9;
+}
+
+/* ========================= */
+/* ADMIN */
+/* ========================= */
+.sidebar {
+    width: 200px;
+    background: linear-gradient(to bottom, #ff6f91, #ff9a9e);
+    color: white;
+    height: 100vh;
+    padding: 20px;
+    float: left;
+}
+
+.main {
+    margin-left: 220px;
+    padding: 20px;
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+.footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    color: #c2185b;
+}
+/* ========================= */
+/* FILTER BOX (ADMIN FILTER) */
+/* ========================= */
+.filter-box {
+    background: #fff0f6;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #ffd1e8;
+    margin-bottom: 20px;
+}
+
+.filter-box input,
+.filter-box select {
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ffc1d6;
+    background: #fff;
+    outline: none;
+}
+
+.filter-box input:focus,
+.filter-box select:focus {
+    border-color: #ff6f91;
+    box-shadow: 0 0 5px rgba(255, 111, 145, 0.3);
+}
+
+/* BUTTON FILTER (SUBMIT) */
+.filter-box .btn {
+    background: linear-gradient(to right, #ff6f91, #ff9a9e);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-box .btn:hover {
+    opacity: 0.85;
+}
+
+/* ========================= */
+/* FORM SUBMIT (SIMPAN / KIRIM ASPIRASI) */
+/* ========================= */
+form button {
+    background: linear-gradient(to right, #ff6f91, #ff9a9e);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+.btn-edit {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: linear-gradient(to right, #ffb3c6, #ff6f91);
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.btn-edit:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+.btn-edit {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: linear-gradient(to right, #ffb3c6, #ff6f91);
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.btn-edit:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+.btn-back {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 15px;
+    background: #ffe4ec;
+    color: #c2185b;
+    border-radius: 10px;
+    text-decoration: none;
+}
